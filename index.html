@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lou Beaumont · games</title>
+<meta name="description" content="Small, hand-made games by Lou Beaumont.">
+<link rel="icon" href="epoch-guardians/icon.png">
+<style>
+  :root { --ink: #3a2a22; --soft: #8a6a5a; --cream: #fbf5e9; --card: #fffaf0; --edge: #3a2a22; --green: #5aa53c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--cream); }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  header h1 { margin: 0; font-size: 30px; letter-spacing: -0.01em; }
+  header p { margin: 4px 0 0; color: var(--soft); }
+  .game { margin-top: 36px; background: var(--card); border: 3px solid var(--edge); border-radius: 22px; box-shadow: 0 5px 0 var(--edge); overflow: hidden; }
+  .game img.banner { display: block; width: 100%; height: auto; border-bottom: 3px solid var(--edge); }
+  .body { display: flex; gap: 18px; padding: 20px; align-items: flex-start; }
+  .body img.icon { width: 72px; height: 72px; border-radius: 18px; border: 2.5px solid var(--edge); flex: none; }
+  .body h2 { margin: 0; font-size: 22px; }
+  .body p { margin: 6px 0 0; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .btn { display: inline-block; padding: 8px 16px; border: 2.5px solid var(--edge); border-radius: 999px; box-shadow: 0 3px 0 var(--edge); color: var(--ink); background: #fff; font-weight: 700; text-decoration: none; }
+  .btn.primary { background: var(--green); color: #fff; }
+  .btn:active { transform: translateY(3px); box-shadow: none; }
+  small { color: var(--soft); }
+  footer { margin-top: 40px; color: var(--soft); font-size: 14px; }
+  footer a { color: inherit; }
+  @media (max-width: 520px) { .body { flex-direction: column; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Lou Beaumont</h1>
+    <p>Small, hand-made games. Offline, no accounts, no paywalls.</p>
+  </header>
+
+  <article class="game">
+    <img class="banner" src="epoch-guardians/feature.jpg" width="1024" height="500" alt="Epoch Guardians: chibi heroes from three ages of history">
+    <div class="body">
+      <img class="icon" src="epoch-guardians/icon.png" width="72" height="72" alt="">
+      <div>
+        <h2>Epoch Guardians</h2>
+        <p>A cosy merge tower defense. Summon heroes from three ages of history, merge them into legends, and hold the road to the Hourglass Keep.</p>
+        <div class="links">
+          <a class="btn primary" href="https://github.com/loubeaumont/epoch-guardians/releases/latest">Download for Android</a>
+          <a class="btn" href="https://github.com/loubeaumont/epoch-guardians">About</a>
+          <a class="btn" href="epoch-guardians/privacy/">Privacy policy</a>
+        </div>
+        <p><small>Android 8.0 or newer. Optional rewarded ads only.</small></p>
+      </div>
+    </div>
+  </article>
+
+  <footer>Contact: <a href="mailto:support@aqouyang.com">support@aqouyang.com</a></footer>
+</main>
+</body>
+</html>
